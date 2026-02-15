@@ -1,0 +1,88 @@
+.root {
+  position: relative;
+}
+
+.toggle {
+  background-color: var(--accentColorNormal);
+}
+
+.selected {
+  background-color: var(--accentColorNormal-hover);
+}
+
+.icon {
+  display: block;
+  width: 14px;
+  height: 14px;
+  object-fit: contain;
+  pointer-events: none;
+  margin: auto;
+}
+
+.panel {
+  position: fixed;
+  top: 88px;
+  left: 20px;
+  z-index: 2147483647;
+  min-width: 320px;
+  padding: 12px;
+  border-radius: 8px;
+  background: rgba(24, 28, 34, 0.95);
+  color: #fff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+
+  span {
+    font-size: 12px;
+  }
+
+  select,
+  input[type="range"] {
+    width: 100%;
+  }
+}
+
+.checkboxRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.buttonPrimary,
+.buttonSecondary {
+  border: 0;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.buttonSecondary {
+  background: #535c66;
+  color: #fff;
+}
+
+.buttonPrimary {
+  background: #2c7be5;
+  color: #fff;
+}

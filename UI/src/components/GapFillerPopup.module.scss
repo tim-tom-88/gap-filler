@@ -1,0 +1,115 @@
+.container {
+  position: fixed;
+  top: 86px;
+  left: 16px;
+  z-index: 2147483647;
+  pointer-events: none;
+}
+
+.panel {
+  min-width: 320px;
+  padding: 12px;
+  border-radius: 8px;
+  background: rgba(24, 28, 34, 0.95);
+  color: #fff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+  pointer-events: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+
+  span {
+    font-size: 12px;
+  }
+}
+
+.rowInline {
+  display: grid;
+  grid-template-columns: 70px 1fr;
+  align-items: center;
+  gap: 10px;
+}
+
+.label {
+  font-size: 13px;
+  color: #d5dde8;
+  font-weight: 600;
+}
+
+.controlCluster {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.valueTag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 112px;
+  padding: 6px 10px;
+  border-radius: 7px;
+  border: 1px solid #4d5c6d;
+  background: #1f2a36;
+  color: #eef3fa;
+  font-size: 12px;
+  line-height: 1;
+}
+
+.miniButton {
+  border: 1px solid #6a7d92;
+  border-radius: 7px;
+  padding: 6px 10px;
+  min-width: 36px;
+  background: #314356;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.miniButton:hover {
+  background: #3b4f65;
+}
+
+.checkboxRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.buttonPrimary,
+.buttonSecondary {
+  border: 0;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.buttonSecondary {
+  background: #4d5b68;
+  color: #fff;
+}
+
+.buttonPrimary {
+  background: #2f80ed;
+  color: #fff;
+}

@@ -1,0 +1,20 @@
+# Visual Studio / .NET
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# CS2 local outputs
+Temp/
+Logs/
+Library/
+
+# UI
+UI/node_modules/
+UI/dist/
+UI/preview-dist/
+
+# OS
+.DS_Store
+Thumbs.db
